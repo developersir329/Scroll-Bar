@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+  
+   
+}
+.cube-container{
+    height: 300px;
+    width: 300px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     transform-style: preserve-3d;
+    animation: rotatecub 6s linear infinite;
+}
+@keyframes rotatecub{
+    from{
+        transform: rotatex(0deg) rotateY(0deg) rotateZ(0deg);
+    }
+    to{
+         transform: rotatex(360deg) rotateY(360deg) rotateZ(360deg);
+    }
+}
+.cube-box{
+     height: 300px;
+    width: 300px;
+    border: 2px solid;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+}
+#top{
+    transform: translateY(-150px) rotateX(90deg);
+    background-color: rgba(165, 42, 42, 0.6);
+}
+#right{
+    transform: translatex(150px)rotatey(90deg);
+    background-color: rgba(42, 79, 165, 0.529);
+}
+#left{
+    transform: translatex(-150px)rotatey(90deg);
+    background-color: rgba(130, 165, 42, 0.49);
+}
+#bottom{
+    transform: translatey(150px)rotatex(90deg);
+    background-color: rgba(165, 42, 87, 0.496);
+}
+#front{
+    transform: translatez(150px);
+    
+}
+#back{
+    transform: translatez(-150px);
+    background-color: rgba(42, 165, 118, 0.512);
+}
